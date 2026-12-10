@@ -1,0 +1,7 @@
+arm_key,benchmark,model_family,levels,cost_space,episodes,solved,replicated_sr_pct,replicated_se_pct,paper_sr_pct,paper_se_pct,paper_ref,mean_steps_solved,mean_wall_s,mean_replan_s,mean_rtf_pct,peak_vram_mb
+cube_lewm,OGB Cube,LeWM (Flat),1,Flat L1,50,12,24.0,6.04,32.0,6.1,Table 9 / Fig. 6,15.0,12.75,2.863,10.46,669.7
+cube_hjepa_l2,OGB Cube,H-JEPA,2,Hierarchical L=2,50,33,66.0,6.7,47.3,2.7,Table 9 / Fig. 6,14.73,8.71,2.499,11.14,371.1
+cube_hjepa_l3,OGB Cube,H-JEPA,3,Hierarchical L=3*,50,28,56.0,7.02,60.0,5.0,Table 9 / Fig. 6,14.32,9.08,2.422,11.38,783.5
+ant_lewm,AntMaze,LeWM (Flat),1,Flat L1,10,2,20.0,12.65,18.0,3.5,Fig. 6 (§4.2),249.5,422.66,12.326,7.79,886.0
+ant_hjepa_l2,AntMaze,H-JEPA,2,Hierarchical L=2,10,4,40.0,15.49,39.3,3.7,Table 1 / Fig. 6,262.5,199.85,5.758,15.7,790.3
+ant_hjepa_l3,AntMaze,H-JEPA,3,Hierarchical L=3,10,7,70.0,14.49,73.3,3.5,Table 1 / Fig. 6,240.0,195.2,6.533,13.95,877.2

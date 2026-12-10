@@ -1,0 +1,49 @@
+model_key,benchmark,total_levels,level,stride,window,component,module_type,params,params_m,pct_of_model,level_total_params
+cube_lewm,OGB Cube,1,L1,1,1,encoder,"ProjectedEncoder[encoder=ViTModel, projector=MLP]",6294336,6.2943,55.76,11288196
+cube_lewm,OGB Cube,1,L1,1,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",4837504,4.8375,42.85,11288196
+cube_lewm,OGB Cube,1,L1,1,1,action_embed,Embedder,156356,0.1564,1.39,11288196
+cube_lewm,OGB Cube,1,L1,1,1,action_encoder,Identity,0,0.0,0.0,11288196
+cube_hjepa_l2,OGB Cube,2,L1,1,1,encoder,"ProjectedEncoder[encoder=ViTModel, projector=MLP]",6294336,6.2943,27.1,11288196
+cube_hjepa_l2,OGB Cube,2,L1,1,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",4837504,4.8375,20.83,11288196
+cube_hjepa_l2,OGB Cube,2,L1,1,1,action_embed,Embedder,156356,0.1564,0.67,11288196
+cube_hjepa_l2,OGB Cube,2,L1,1,1,action_encoder,Identity,0,0.0,0.0,11288196
+cube_hjepa_l2,OGB Cube,2,L2,2,1,encoder,ProjectedEncoder[encoder=ResidualLatentMLP],148416,0.1484,0.64,11934668
+cube_hjepa_l2,OGB Cube,2,L2,2,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",11584128,11.5841,49.88,11934668
+cube_hjepa_l2,OGB Cube,2,L2,2,1,action_embed,Embedder,151488,0.1515,0.65,11934668
+cube_hjepa_l2,OGB Cube,2,L2,2,1,action_encoder,SequenceEncoder[encoder=TransformerEncoder],50636,0.0506,0.22,11934668
+cube_hjepa_l3,OGB Cube,3,L1,1,1,encoder,"ProjectedEncoder[encoder=ViTModel, projector=MLP]",6294336,6.2943,17.9,11288196
+cube_hjepa_l3,OGB Cube,3,L1,1,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",4837504,4.8375,13.76,11288196
+cube_hjepa_l3,OGB Cube,3,L1,1,1,action_embed,Embedder,156356,0.1564,0.44,11288196
+cube_hjepa_l3,OGB Cube,3,L1,1,1,action_encoder,Identity,0,0.0,0.0,11288196
+cube_hjepa_l3,OGB Cube,3,L2,2,1,encoder,ProjectedEncoder[encoder=ResidualLatentMLP],148416,0.1484,0.42,11934668
+cube_hjepa_l3,OGB Cube,3,L2,2,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",11584128,11.5841,32.95,11934668
+cube_hjepa_l3,OGB Cube,3,L2,2,1,action_embed,Embedder,151488,0.1515,0.43,11934668
+cube_hjepa_l3,OGB Cube,3,L2,2,1,action_encoder,SequenceEncoder[encoder=TransformerEncoder],50636,0.0506,0.14,11934668
+cube_hjepa_l3,OGB Cube,3,L3,2,1,encoder,ProjectedEncoder[encoder=ResidualLatentMLP],148416,0.1484,0.42,11934668
+cube_hjepa_l3,OGB Cube,3,L3,2,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",11584128,11.5841,32.95,11934668
+cube_hjepa_l3,OGB Cube,3,L3,2,1,action_embed,Embedder,151488,0.1515,0.43,11934668
+cube_hjepa_l3,OGB Cube,3,L3,2,1,action_encoder,SequenceEncoder[encoder=TransformerEncoder],50636,0.0506,0.14,11934668
+ant_lewm,AntMaze,1,L1,1,1,encoder,"FusionEncoder[pixel_encoder=ProjectedEncoder(ViTModel), proprio_encoder=ProjectedEncoder(MLP)]",6362368,6.3624,51.52,12349210
+ant_lewm,AntMaze,1,L1,1,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",5379328,5.3793,43.56,12349210
+ant_lewm,AntMaze,1,L1,1,1,action_embed,Embedder,607514,0.6075,4.92,12349210
+ant_lewm,AntMaze,1,L1,1,1,action_encoder,Identity,0,0.0,0.0,12349210
+ant_hjepa_l2,AntMaze,2,L1,1,1,encoder,"FusionEncoder[pixel_encoder=ProjectedEncoder(ViTModel), proprio_encoder=ProjectedEncoder(MLP)]",6362368,6.3624,27.01,12349210
+ant_hjepa_l2,AntMaze,2,L1,1,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",5379328,5.3793,22.84,12349210
+ant_hjepa_l2,AntMaze,2,L1,1,1,action_embed,Embedder,607514,0.6075,2.58,12349210
+ant_hjepa_l2,AntMaze,2,L1,1,1,action_encoder,Identity,0,0.0,0.0,12349210
+ant_hjepa_l2,AntMaze,2,L2,2,1,encoder,ProjectedEncoder[encoder=ResidualLatentMLP],296448,0.2964,1.26,11204812
+ant_hjepa_l2,AntMaze,2,L2,2,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",10247552,10.2476,43.51,11204812
+ant_hjepa_l2,AntMaze,2,L2,2,1,action_embed,Embedder,597888,0.5979,2.54,11204812
+ant_hjepa_l2,AntMaze,2,L2,2,1,action_encoder,SequenceEncoder[encoder=TransformerEncoder],62924,0.0629,0.27,11204812
+ant_hjepa_l3,AntMaze,3,L1,1,1,encoder,"FusionEncoder[pixel_encoder=ProjectedEncoder(ViTModel), proprio_encoder=ProjectedEncoder(MLP)]",6362368,6.3624,18.3,12349210
+ant_hjepa_l3,AntMaze,3,L1,1,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",5379328,5.3793,15.48,12349210
+ant_hjepa_l3,AntMaze,3,L1,1,1,action_embed,Embedder,607514,0.6075,1.75,12349210
+ant_hjepa_l3,AntMaze,3,L1,1,1,action_encoder,Identity,0,0.0,0.0,12349210
+ant_hjepa_l3,AntMaze,3,L2,2,1,encoder,ProjectedEncoder[encoder=ResidualLatentMLP],296448,0.2964,0.85,11204812
+ant_hjepa_l3,AntMaze,3,L2,2,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",10247552,10.2476,29.48,11204812
+ant_hjepa_l3,AntMaze,3,L2,2,1,action_embed,Embedder,597888,0.5979,1.72,11204812
+ant_hjepa_l3,AntMaze,3,L2,2,1,action_encoder,SequenceEncoder[encoder=TransformerEncoder],62924,0.0629,0.18,11204812
+ant_hjepa_l3,AntMaze,3,L3,2,1,encoder,ProjectedEncoder[encoder=ResidualLatentMLP],296448,0.2964,0.85,11204812
+ant_hjepa_l3,AntMaze,3,L3,2,1,predictor,"ProjectedPredictor[predictor=ARPredictor, projector=MLP]",10247552,10.2476,29.48,11204812
+ant_hjepa_l3,AntMaze,3,L3,2,1,action_embed,Embedder,597888,0.5979,1.72,11204812
+ant_hjepa_l3,AntMaze,3,L3,2,1,action_encoder,SequenceEncoder[encoder=TransformerEncoder],62924,0.0629,0.18,11204812

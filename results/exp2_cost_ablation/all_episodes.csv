@@ -1,0 +1,181 @@
+arm_key,model_key,benchmark,model_family,levels,cost_space,config_name,episode_idx,dataset_episode_id,seed,success,steps_executed,eval_budget,steps_to_success,sim_dt_s,sim_time_s,wall_time_s,rtf_pct,fps,num_replan_calls,mean_replan_latency_s,mean_sim_step_latency_ms,peak_vram_mb,video_path,num_solver_records
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,0,152,42,True,19,30,19.0,0.05,0.95,10.2424,9.2751,1.855,2,3.8255,152.432,669.74,exp2_cost_ablation/videos/cube_l3_native_l1/ep_00_SUCCESS.mp4,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,1,26,43,False,30,30,,0.05,1.5,13.2858,11.2902,2.258,3,2.5307,210.876,669.74,exp2_cost_ablation/videos/cube_l3_native_l1/ep_01_FAIL.mp4,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,2,115,44,False,30,30,,0.05,1.5,14.2902,10.4967,2.0993,3,3.1697,177.075,669.74,exp2_cost_ablation/videos/cube_l3_native_l1/ep_02_FAIL.mp4,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,3,46,45,True,18,30,18.0,0.05,0.9,9.9152,9.077,1.8154,2,3.7736,148.001,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,4,38,46,False,30,30,,0.05,1.5,13.1679,11.3913,2.2783,3,2.4488,215.606,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,5,7,47,False,30,30,,0.05,1.5,11.3971,13.1612,2.6322,3,2.0142,198.316,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,6,79,48,True,18,30,18.0,0.05,0.9,13.8169,6.5138,1.3028,2,5.6286,159.983,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,7,171,49,True,19,30,19.0,0.05,0.95,9.2114,10.3133,2.0627,2,3.3095,152.495,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,8,148,50,False,30,30,,0.05,1.5,14.7876,10.1436,2.0287,3,3.0061,213.68,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,9,56,51,False,30,30,,0.05,1.5,13.0229,11.5181,2.3036,3,2.6157,191.694,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,10,20,52,False,30,30,,0.05,1.5,13.5062,11.106,2.2212,3,2.8751,180.776,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,11,178,53,False,30,30,,0.05,1.5,10.8259,13.8556,2.7711,3,2.0467,173.549,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,12,106,54,False,30,30,,0.05,1.5,12.3658,12.1302,2.426,3,2.2949,203.009,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,13,24,55,False,30,30,,0.05,1.5,15.7091,9.5486,1.9097,3,3.7161,168.914,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,14,144,56,False,30,30,,0.05,1.5,11.1276,13.48,2.696,3,1.8799,203.252,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,15,197,57,True,20,30,20.0,0.05,1.0,10.9675,9.1178,1.8236,2,4.074,156.642,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,16,190,58,False,30,30,,0.05,1.5,15.6443,9.5882,1.9176,3,3.5648,183.329,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,17,37,59,False,30,30,,0.05,1.5,13.1432,11.4128,2.2826,3,2.7793,177.971,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,18,138,60,False,30,30,,0.05,1.5,12.4156,12.0815,2.4163,3,2.2677,207.869,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,19,50,61,False,30,30,,0.05,1.5,14.4932,10.3497,2.0699,3,2.9206,212.27,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,20,121,62,False,30,30,,0.05,1.5,16.0519,9.3447,1.8689,3,3.7339,179.639,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,21,189,63,False,30,30,,0.05,1.5,15.6988,9.5549,1.911,3,3.2368,221.788,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,22,157,64,False,30,30,,0.05,1.5,11.8426,12.6661,2.5332,3,2.3477,177.756,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,23,130,65,False,30,30,,0.05,1.5,10.3137,14.5438,2.9088,3,1.7485,187.71,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,24,187,66,True,19,30,19.0,0.05,0.95,8.8822,10.6955,2.1391,2,3.1455,152.422,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,25,153,67,False,30,30,,0.05,1.5,13.8532,10.8279,2.1656,3,2.583,226.08,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,26,25,68,False,30,30,,0.05,1.5,14.5545,10.3061,2.0612,3,3.2804,174.56,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,27,196,69,False,30,30,,0.05,1.5,11.2264,13.3613,2.6723,3,2.0839,184.244,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,28,147,70,True,19,30,19.0,0.05,0.95,10.6922,8.885,1.777,2,4.0027,158.045,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,29,164,71,False,30,30,,0.05,1.5,12.9256,11.6049,2.321,3,2.8287,164.424,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,30,75,72,False,30,30,,0.05,1.5,14.0427,10.6817,2.1363,3,3.0759,178.34,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,31,70,73,True,19,30,19.0,0.05,0.95,12.5109,7.5934,1.5187,2,4.8438,166.075,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,32,104,74,False,30,30,,0.05,1.5,14.341,10.4595,2.0919,3,2.9536,202.969,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,33,51,75,True,20,30,20.0,0.05,1.0,10.5322,9.4947,1.8989,2,3.8643,155.757,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,34,9,76,True,19,30,19.0,0.05,0.95,8.0895,11.7436,2.3487,2,2.655,163.499,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,35,92,77,True,18,30,18.0,0.05,0.9,8.5533,10.5223,2.1045,2,2.9869,161.219,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,36,150,78,False,30,30,,0.05,1.5,14.6265,10.2553,2.0511,3,3.2239,183.51,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,37,133,79,False,30,30,,0.05,1.5,14.2328,10.539,2.1078,3,2.8791,207.239,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,38,176,80,False,30,30,,0.05,1.5,11.0003,13.636,2.7272,3,2.2445,158.03,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,39,96,81,False,30,30,,0.05,1.5,14.9167,10.0558,2.0112,3,3.2689,189.254,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,40,188,82,False,30,30,,0.05,1.5,13.7628,10.899,2.1798,3,2.5613,225.144,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,41,33,83,False,30,30,,0.05,1.5,15.007,9.9953,1.9991,3,2.9929,223.267,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,42,3,84,True,18,30,18.0,0.05,0.9,8.5807,10.4887,2.0977,2,3.0766,151.712,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,43,29,85,False,30,30,,0.05,1.5,13.0604,11.4851,2.297,3,2.542,201.271,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,44,173,86,True,20,30,20.0,0.05,1.0,14.5523,6.8718,1.3744,2,5.9031,152.558,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,45,67,87,True,17,30,17.0,0.05,0.85,11.3653,7.4789,1.4958,2,4.4941,158.48,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,46,101,88,False,30,30,,0.05,1.5,17.743,8.454,1.6908,3,4.278,181.812,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,47,8,89,True,19,30,19.0,0.05,0.95,8.9636,10.5984,2.1197,2,3.2887,140.364,669.74,,2
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,48,54,90,False,30,30,,0.05,1.5,15.0768,9.9491,1.9898,3,3.159,207.405,669.74,,4
+cube_l3_native_l1,cube_hjepa_l3,OGB Cube,H-JEPA,3,Native L1,cube_flat,49,84,91,False,30,30,,0.05,1.5,14.2926,10.4949,2.099,3,3.116,183.135,669.74,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,0,152,42,False,30,30,,0.05,1.5,13.5,11.1111,2.2222,3,2.9915,167.612,780.75,exp2_cost_ablation/videos/cube_l3_l2_proj/ep_00_FAIL.mp4,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,1,26,43,False,30,30,,0.05,1.5,12.8438,11.6788,2.3358,3,2.6691,179.131,780.75,exp2_cost_ablation/videos/cube_l3_l2_proj/ep_01_FAIL.mp4,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,2,115,44,False,30,30,,0.05,1.5,15.3303,9.7845,1.9569,3,3.3436,196.278,780.75,exp2_cost_ablation/videos/cube_l3_l2_proj/ep_02_FAIL.mp4,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,3,46,45,False,30,30,,0.05,1.5,14.7784,10.15,2.03,3,3.288,182.016,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,4,38,46,False,30,30,,0.05,1.5,16.3661,9.1653,1.8331,3,3.8396,179.534,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,5,7,47,False,30,30,,0.05,1.5,18.6744,8.0324,1.6065,3,4.2733,216.831,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,6,79,48,False,30,30,,0.05,1.5,18.037,8.3162,1.6632,3,4.3439,185.386,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,7,171,49,True,19,30,19.0,0.05,0.95,8.7664,10.8368,2.1674,2,3.1382,146.475,780.75,,2
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,8,148,50,False,30,30,,0.05,1.5,13.1642,11.3945,2.2789,3,2.8571,170.109,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,9,56,51,False,30,30,,0.05,1.5,14.5489,10.31,2.062,3,3.4387,156.775,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,10,20,52,False,30,30,,0.05,1.5,11.036,13.5919,2.7184,3,2.0399,182.088,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,11,178,53,False,30,30,,0.05,1.5,16.2753,9.2164,1.8433,3,3.8188,178.482,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,12,106,54,False,30,30,,0.05,1.5,11.9816,12.5192,2.5038,3,2.4468,171.897,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,13,24,55,False,30,30,,0.05,1.5,17.2947,8.6732,1.7346,3,4.2461,168.754,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,14,144,56,False,30,30,,0.05,1.5,12.2038,12.2912,2.4582,3,2.1221,216.204,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,15,197,57,False,30,30,,0.05,1.5,13.1809,11.3801,2.276,3,2.364,225.518,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,16,190,58,False,30,30,,0.05,1.5,13.2715,11.3024,2.2605,3,2.788,181.763,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,17,37,59,False,30,30,,0.05,1.5,11.8893,12.6164,2.5233,3,2.2888,186.033,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,18,138,60,True,17,30,17.0,0.05,0.85,11.8565,7.169,1.4338,2,4.8704,141.047,780.75,,2
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,19,50,61,False,30,30,,0.05,1.5,18.5345,8.093,1.6186,3,4.2423,215.099,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,20,121,62,False,30,30,,0.05,1.5,15.7027,9.5525,1.9105,3,3.5984,181.76,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,21,189,63,False,30,30,,0.05,1.5,11.5469,12.9905,2.5981,3,2.3201,169.871,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,22,157,64,False,30,30,,0.05,1.5,17.6907,8.479,1.6958,3,4.3212,175.076,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,23,130,65,False,30,30,,0.05,1.5,16.1734,9.2745,1.8549,3,3.8079,175.913,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,24,187,66,True,20,30,20.0,0.05,1.0,9.0725,11.0223,2.2045,2,3.1403,155.103,780.75,,2
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,25,153,67,True,18,30,18.0,0.05,0.9,8.2549,10.9027,2.1805,2,2.8477,159.97,780.75,,2
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,26,25,68,False,30,30,,0.05,1.5,11.4655,13.0827,2.6165,3,2.0202,200.185,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,27,196,69,False,30,30,,0.05,1.5,15.2301,9.8489,1.9698,3,3.4466,181.12,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,28,147,70,False,30,30,,0.05,1.5,14.4763,10.3618,2.0724,3,3.2173,178.68,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,29,164,71,False,30,30,,0.05,1.5,9.7988,15.3079,3.0616,3,1.7601,167.352,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,30,75,72,False,30,30,,0.05,1.5,11.206,13.3857,2.6771,3,2.1501,176.138,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,31,70,73,False,30,30,,0.05,1.5,16.346,9.1766,1.8353,3,3.3849,229.303,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,32,104,74,False,30,30,,0.05,1.5,14.9194,10.054,2.0108,3,3.3757,177.496,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,33,51,75,False,30,30,,0.05,1.5,12.3184,12.1769,2.4354,3,2.4162,187.77,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,34,9,76,False,30,30,,0.05,1.5,11.9603,12.5415,2.5083,3,2.3567,181.121,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,35,92,77,False,30,30,,0.05,1.5,11.0009,13.6353,2.7271,3,2.0376,181.038,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,36,150,78,True,18,30,18.0,0.05,0.9,8.3157,10.8229,2.1646,2,2.9328,153.131,780.75,,2
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,37,133,79,False,30,30,,0.05,1.5,15.3979,9.7416,1.9483,3,3.3539,197.641,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,38,176,80,False,30,30,,0.05,1.5,10.3835,14.446,2.8892,3,1.9362,169.442,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,39,96,81,False,30,30,,0.05,1.5,14.5538,10.3066,2.0613,3,3.3592,165.786,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,40,188,82,False,30,30,,0.05,1.5,14.3487,10.4539,2.0908,3,3.1551,180.863,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,41,33,83,False,30,30,,0.05,1.5,13.7562,10.9042,2.1808,3,2.9883,177.452,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,42,3,84,True,18,30,18.0,0.05,0.9,11.1046,8.1047,1.6209,2,4.3608,148.94,780.75,,2
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,43,29,85,False,30,30,,0.05,1.5,13.6226,11.0111,2.2022,3,2.7691,196.86,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,44,173,86,False,30,30,,0.05,1.5,17.8459,8.4053,1.6811,3,4.2734,186.136,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,45,67,87,False,30,30,,0.05,1.5,18.0637,8.3039,1.6608,3,4.2423,197.661,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,46,101,88,False,30,30,,0.05,1.5,17.5263,8.5586,1.7117,3,4.2753,174.088,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,47,8,89,False,30,30,,0.05,1.5,14.143,10.606,2.1212,3,2.8612,205.901,780.75,,4
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,48,54,90,True,19,30,19.0,0.05,0.95,8.5866,11.0638,2.2128,2,3.0939,141.107,780.75,,2
+cube_l3_l2_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L2 Projection,cube_l2_project,49,84,91,True,18,30,18.0,0.05,0.9,10.4949,8.5756,1.7151,2,3.9568,161.337,780.75,,2
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,0,152,42,False,30,30,,0.05,1.5,18.134,8.2717,1.6543,3,4.4446,177.787,798.92,exp2_cost_ablation/videos/cube_l3_l3_proj/ep_00_FAIL.mp4,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,1,26,43,False,30,30,,0.05,1.5,13.1936,11.3691,2.2738,3,2.5741,202.645,798.92,exp2_cost_ablation/videos/cube_l3_l3_proj/ep_01_FAIL.mp4,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,2,115,44,False,30,30,,0.05,1.5,14.7267,10.1856,2.0371,3,3.3309,175.333,798.92,exp2_cost_ablation/videos/cube_l3_l3_proj/ep_02_FAIL.mp4,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,3,46,45,False,30,30,,0.05,1.5,14.7329,10.1813,2.0363,3,3.3321,175.428,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,4,38,46,True,19,30,19.0,0.05,0.95,12.6687,7.4988,1.4998,2,5.0261,153.913,798.92,,2
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,5,7,47,False,30,30,,0.05,1.5,18.1234,8.2766,1.6553,3,4.0863,217.201,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,6,79,48,False,30,30,,0.05,1.5,15.6158,9.6056,1.9211,3,3.5141,187.903,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,7,171,49,True,15,30,15.0,0.05,0.75,10.5847,7.0857,1.4171,2,4.3058,151.778,798.92,,2
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,8,148,50,False,30,30,,0.05,1.5,11.447,13.1039,2.6208,3,2.2008,179.424,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,9,56,51,False,30,30,,0.05,1.5,17.3595,8.6408,1.7282,3,4.3662,157.817,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,10,20,52,False,30,30,,0.05,1.5,13.2472,11.3231,2.2646,3,2.8344,175.704,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,11,178,53,False,30,30,,0.05,1.5,14.3288,10.4684,2.0937,3,3.1736,178.071,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,12,106,54,False,30,30,,0.05,1.5,13.9274,10.7701,2.154,3,2.8661,197.378,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,13,24,55,False,30,30,,0.05,1.5,12.9522,11.5811,2.3162,3,2.8286,165.423,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,14,144,56,False,30,30,,0.05,1.5,13.4927,11.1172,2.2234,3,2.6419,206.184,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,15,197,57,False,30,30,,0.05,1.5,15.4907,9.6832,1.9366,3,3.1046,228.77,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,16,190,58,False,30,30,,0.05,1.5,9.8276,15.2632,3.0526,3,1.7553,168.949,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,17,37,59,False,30,30,,0.05,1.5,15.1605,9.8941,1.9788,3,3.3805,185.887,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,18,138,60,True,11,30,11.0,0.05,0.55,11.8566,4.6388,0.9278,2,5.3052,138.473,798.92,,2
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,19,50,61,False,30,30,,0.05,1.5,17.6598,8.4939,1.6988,3,4.3353,172.368,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,20,121,62,False,30,30,,0.05,1.5,19.2791,7.7805,1.5561,3,4.6563,196.675,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,21,189,63,False,30,30,,0.05,1.5,17.3938,8.6237,1.7247,3,4.1592,182.087,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,22,157,64,False,30,30,,0.05,1.5,17.7109,8.4694,1.6939,3,4.3296,174.891,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,23,130,65,False,30,30,,0.05,1.5,10.4299,14.3818,2.8764,3,1.8452,181.267,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,24,187,66,False,30,30,,0.05,1.5,14.1279,10.6173,2.1235,3,3.0692,182.23,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,25,153,67,False,30,30,,0.05,1.5,11.6459,12.8801,2.576,3,2.1562,191.755,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,26,25,68,False,30,30,,0.05,1.5,11.8325,12.6769,2.5354,3,2.2865,184.189,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,27,196,69,False,30,30,,0.05,1.5,18.1384,8.2697,1.6539,3,4.3112,192.776,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,28,147,70,False,30,30,,0.05,1.5,13.9099,10.7837,2.1567,3,3.0597,175.218,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,29,164,71,False,30,30,,0.05,1.5,10.0822,14.8777,2.9755,3,1.8791,164.627,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,30,75,72,False,30,30,,0.05,1.5,14.4905,10.3516,2.0703,3,3.0008,203.262,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,31,70,73,False,30,30,,0.05,1.5,18.4311,8.1384,1.6277,3,4.284,206.628,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,32,104,74,False,30,30,,0.05,1.5,17.9513,8.3559,1.6712,3,4.2089,197.203,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,33,51,75,False,30,30,,0.05,1.5,16.7435,8.9587,1.7917,3,3.8867,188.277,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,34,9,76,False,30,30,,0.05,1.5,17.5833,8.5308,1.7062,3,4.054,200.791,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,35,92,77,False,30,30,,0.05,1.5,14.4932,10.3497,2.0699,3,3.2021,181.001,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,36,150,78,False,30,30,,0.05,1.5,12.3903,12.1063,2.4213,3,2.1621,218.67,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,37,133,79,False,30,30,,0.05,1.5,18.2399,8.2237,1.6447,3,4.283,199.663,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,38,176,80,True,19,30,19.0,0.05,0.95,11.4057,8.3292,1.6658,2,4.478,144.101,798.92,,2
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,39,96,81,False,30,30,,0.05,1.5,15.3366,9.7805,1.9561,3,3.6228,165.49,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,40,188,82,False,30,30,,0.05,1.5,14.011,10.7059,2.1412,3,3.0423,180.888,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,41,33,83,False,30,30,,0.05,1.5,15.6249,9.6001,1.92,3,3.1848,224.832,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,42,3,84,False,30,30,,0.05,1.5,12.7065,11.805,2.361,3,2.5445,187.885,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,43,29,85,False,30,30,,0.05,1.5,18.9015,7.9359,1.5872,3,4.3712,214.361,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,44,173,86,True,19,30,19.0,0.05,0.95,12.2795,7.7365,1.5473,2,4.8765,148.613,798.92,,2
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,45,67,87,False,30,30,,0.05,1.5,15.391,9.746,1.9492,3,3.4752,183.901,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,46,101,88,False,30,30,,0.05,1.5,15.6671,9.5742,1.9148,3,3.6519,174.501,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,47,8,89,False,30,30,,0.05,1.5,12.444,12.054,2.4108,3,2.2883,206.633,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,48,54,90,False,30,30,,0.05,1.5,17.1443,8.7493,1.7499,3,3.8105,211.588,798.92,,4
+cube_l3_l3_proj,cube_hjepa_l3,OGB Cube,H-JEPA,3,L3 Projection,cube_l3_project,49,84,91,False,30,30,,0.05,1.5,17.5269,8.5583,1.7117,3,4.0245,201.974,798.92,,4
+ant_l3_native_l1,ant_hjepa_l3,AntMaze,H-JEPA,3,Native L1,ant_flat,0,0,42,False,350,350,,0.1,35.0,529.4608,6.6105,0.661,35,14.4774,72.223,886.35,exp2_cost_ablation/videos/ant_l3_native_l1/ep_00_FAIL.mp4,37
+ant_l3_native_l1,ant_hjepa_l3,AntMaze,H-JEPA,3,Native L1,ant_flat,1,1,43,True,208,350,208.0,0.1,20.8,399.233,5.21,0.521,21,18.411,67.389,887.33,exp2_cost_ablation/videos/ant_l3_native_l1/ep_01_SUCCESS.mp4,21
+ant_l3_native_l1,ant_hjepa_l3,AntMaze,H-JEPA,3,Native L1,ant_flat,2,2,44,False,350,350,,0.1,35.0,485.734,7.2056,0.7206,35,13.2198,73.148,887.33,exp2_cost_ablation/videos/ant_l3_native_l1/ep_02_FAIL.mp4,37
+ant_l3_native_l1,ant_hjepa_l3,AntMaze,H-JEPA,3,Native L1,ant_flat,3,3,45,False,350,350,,0.1,35.0,516.3323,6.7786,0.6779,35,14.088,73.821,887.33,,37
+ant_l3_native_l1,ant_hjepa_l3,AntMaze,H-JEPA,3,Native L1,ant_flat,4,4,46,True,179,350,179.0,0.1,17.9,353.45,5.0644,0.5064,18,19.042,66.422,887.33,,18
+ant_l3_native_l1,ant_hjepa_l3,AntMaze,H-JEPA,3,Native L1,ant_flat,5,5,47,False,350,350,,0.1,35.0,476.8319,7.3401,0.734,35,12.9734,72.259,887.33,,37
+ant_l3_native_l1,ant_hjepa_l3,AntMaze,H-JEPA,3,Native L1,ant_flat,6,6,48,False,350,350,,0.1,35.0,481.2564,7.2726,0.7273,35,13.0864,73.756,887.33,,37
+ant_l3_native_l1,ant_hjepa_l3,AntMaze,H-JEPA,3,Native L1,ant_flat,7,7,49,False,350,350,,0.1,35.0,455.6931,7.6806,0.7681,35,12.355,73.869,887.33,,37
+ant_l3_native_l1,ant_hjepa_l3,AntMaze,H-JEPA,3,Native L1,ant_flat,8,8,50,True,180,350,180.0,0.1,18.0,243.3506,7.3967,0.7397,18,12.9272,65.803,887.33,,18
+ant_l3_native_l1,ant_hjepa_l3,AntMaze,H-JEPA,3,Native L1,ant_flat,9,9,51,False,350,350,,0.1,35.0,540.695,6.4731,0.6473,35,14.7681,75.59,887.33,,37
+ant_l3_l2_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L2 Projection,ant_l2_project,0,0,42,False,350,350,,0.1,35.0,432.9787,8.0835,0.8084,35,11.6656,78.356,976.53,exp2_cost_ablation/videos/ant_l3_l2_proj/ep_00_FAIL.mp4,37
+ant_l3_l2_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L2 Projection,ant_l2_project,1,1,43,False,350,350,,0.1,35.0,487.3418,7.1818,0.7182,35,13.2499,74.909,974.84,exp2_cost_ablation/videos/ant_l3_l2_proj/ep_01_FAIL.mp4,37
+ant_l3_l2_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L2 Projection,ant_l2_project,2,2,44,False,350,350,,0.1,35.0,394.5408,8.8711,0.8871,35,10.6198,72.531,974.84,exp2_cost_ablation/videos/ant_l3_l2_proj/ep_02_FAIL.mp4,37
+ant_l3_l2_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L2 Projection,ant_l2_project,3,3,45,True,211,350,211.0,0.1,21.1,306.8361,6.8766,0.6877,22,13.3741,66.696,974.84,,22
+ant_l3_l2_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L2 Projection,ant_l2_project,4,4,46,True,179,350,179.0,0.1,17.9,351.977,5.0856,0.5086,18,18.9569,66.786,974.84,,18
+ant_l3_l2_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L2 Projection,ant_l2_project,5,5,47,False,350,350,,0.1,35.0,539.9309,6.4823,0.6482,35,14.778,72.07,974.84,,37
+ant_l3_l2_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L2 Projection,ant_l2_project,6,6,48,False,350,350,,0.1,35.0,497.6177,7.0335,0.7034,35,13.53,76.401,974.84,,37
+ant_l3_l2_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L2 Projection,ant_l2_project,7,7,49,False,350,350,,0.1,35.0,491.4128,7.1223,0.7122,35,13.3572,75.904,974.84,,37
+ant_l3_l2_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L2 Projection,ant_l2_project,8,8,50,True,238,350,238.0,0.1,23.8,376.879,6.315,0.6315,24,15.116,65.862,974.84,,24
+ant_l3_l2_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L2 Projection,ant_l2_project,9,9,51,True,182,350,182.0,0.1,18.2,261.2793,6.9657,0.6966,19,13.1765,67.035,974.84,,19
+ant_l3_l3_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L3 Projection,ant_l3_project,0,0,42,True,315,350,315.0,0.1,31.5,463.2931,6.7992,0.6799,32,13.8952,65.887,982.38,exp2_cost_ablation/videos/ant_l3_l3_proj/ep_00_SUCCESS.mp4,32
+ant_l3_l3_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L3 Projection,ant_l3_project,1,1,43,True,206,350,206.0,0.1,20.6,253.8103,8.1163,0.8116,21,11.5047,66.007,984.22,exp2_cost_ablation/videos/ant_l3_l3_proj/ep_01_SUCCESS.mp4,21
+ant_l3_l3_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L3 Projection,ant_l3_project,2,2,44,True,182,350,182.0,0.1,18.2,202.145,9.0034,0.9003,19,10.0632,67.148,984.22,exp2_cost_ablation/videos/ant_l3_l3_proj/ep_02_SUCCESS.mp4,19
+ant_l3_l3_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L3 Projection,ant_l3_project,3,3,45,False,350,350,,0.1,35.0,496.1409,7.0544,0.7054,35,13.4894,76.223,984.22,,37
+ant_l3_l3_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L3 Projection,ant_l3_project,4,4,46,True,259,350,259.0,0.1,25.9,426.5064,6.0726,0.6073,26,15.8067,66.666,984.22,,26
+ant_l3_l3_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L3 Projection,ant_l3_project,5,5,47,False,350,350,,0.1,35.0,476.0015,7.3529,0.7353,35,12.9024,77.516,984.22,,37
+ant_l3_l3_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L3 Projection,ant_l3_project,6,6,48,False,350,350,,0.1,35.0,469.991,7.447,0.7447,35,12.7753,72.555,984.22,,37
+ant_l3_l3_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L3 Projection,ant_l3_project,7,7,49,True,117,350,117.0,0.1,11.7,284.145,4.1176,0.4118,12,23.1053,65.541,984.22,,12
+ant_l3_l3_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L3 Projection,ant_l3_project,8,8,50,True,247,350,247.0,0.1,24.7,370.4993,6.6667,0.6667,25,14.2262,66.866,984.22,,25
+ant_l3_l3_proj,ant_hjepa_l3,AntMaze,H-JEPA,3,L3 Projection,ant_l3_project,9,9,51,False,350,350,,0.1,35.0,270.4912,12.9394,1.2939,35,7.0739,72.709,984.22,,37

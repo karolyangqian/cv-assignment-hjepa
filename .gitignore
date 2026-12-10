@@ -1,1 +1,59 @@
+# Assignment instructions & local scratch workspace (thesis archive / non-HJEPA docs)
 IF5152-Project-Assignment.md
+scratch/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local notebook work dirs & temporary artifacts
+_work/
+artifacts_local/
+H-JEPA/
+hjepa_data/
+outputs/
+multirun/
+wandb/
+
+# Datasets & large model checkpoints (GitHub 100 MB limit - IF5152 Section 5)
+data/
+datasets/
+ckpts/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.h5
+*.hdf5
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

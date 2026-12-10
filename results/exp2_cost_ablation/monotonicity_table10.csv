@@ -1,0 +1,13 @@
+benchmark,arm_key,subset,n_episodes,level,neg_spearman_mean,neg_spearman_se,paper_table10_ref
+AntMaze,ant_hjepa_l3,Held-Out Expert (Table 10),50,L1,0.5993,0.0368,
+AntMaze,ant_hjepa_l3,Held-Out Expert (Table 10),50,L2,0.776,0.0279,0.68
+AntMaze,ant_hjepa_l3,Held-Out Expert (Table 10),50,L3,0.8118,0.0294,
+OGB Cube,cube_hjepa_l3,Held-Out Expert (Table 10),50,L1,0.5373,0.0234,
+OGB Cube,cube_hjepa_l3,Held-Out Expert (Table 10),50,L2,0.405,0.0174,1.0
+OGB Cube,cube_hjepa_l3,Held-Out Expert (Table 10),50,L3,0.3463,0.0161,
+OGB Cube,cube_hjepa_l3,Closed-Loop All,50,L1,0.3681,0.0441,
+OGB Cube,cube_hjepa_l3,Closed-Loop All,50,L2,0.379,0.0559,
+OGB Cube,cube_hjepa_l3,Closed-Loop All,50,L3,0.3465,0.0595,
+OGB Cube,cube_hjepa_l3,Closed-Loop Solved,28,L1,0.2416,0.0496,
+OGB Cube,cube_hjepa_l3,Closed-Loop Solved,28,L2,0.0848,0.0411,
+OGB Cube,cube_hjepa_l3,Closed-Loop Solved,28,L3,0.0518,0.038,

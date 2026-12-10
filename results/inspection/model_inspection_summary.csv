@@ -1,0 +1,7 @@
+model_key,benchmark,model_family,root_class,num_levels,level_strides,level_windows,total_params,total_params_m,trainable_params,ckpt_size_mb
+cube_lewm,OGB Cube,LeWM (Flat),HJEPA,1,[1],[1],11288196,11.288,11288196,45.34
+cube_hjepa_l2,OGB Cube,H-JEPA,HJEPA,2,"[1, 2]","[1, 1]",23222864,23.223,23222864,93.24
+cube_hjepa_l3,OGB Cube,H-JEPA,HJEPA,3,"[1, 2, 2]","[1, 1, 1]",35157532,35.158,35157532,141.14
+ant_lewm,AntMaze,LeWM (Flat),HJEPA,1,[1],[1],12349210,12.349,12349210,49.59
+ant_hjepa_l2,AntMaze,H-JEPA,HJEPA,2,"[1, 2]","[1, 1]",23554022,23.554,23554022,94.57
+ant_hjepa_l3,AntMaze,H-JEPA,HJEPA,3,"[1, 2, 2]","[1, 1, 1]",34758834,34.759,34758834,139.54

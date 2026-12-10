@@ -1,0 +1,21 @@
+timestamp_utc=2026-12-10T02:23:45Z
+python_version=3.13.18
+platform=Linux-6.6.159+-x86_64-with-glibc2.39
+upstream_pyproject_requires_python=['requires-python = ">=3.11,<3.12"']
+mujoco==3.14.0 installed cleanly
+standard_dm_control_ogbench_returncode=1
+=== STANDARD INSTALL STDERR (LAST 4000 CHARS) ===
+  error: subprocess-exited-with-error
+  
+  × Building wheel for labmaze (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> No available output.
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for labmaze
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> labmaze
+
+=== APPLYING --no-deps WORKAROUND (unused labmaze build blocked) ===
